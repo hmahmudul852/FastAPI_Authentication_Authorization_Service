@@ -1,0 +1,8 @@
+.cursor
+.pytest_cache
+app/__pycache__
+app/routers/__pycache__
+frontend/node_modules
+frontend/dist
+frontend/public
+tests/__pycache__
